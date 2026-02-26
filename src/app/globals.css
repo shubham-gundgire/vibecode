@@ -8,8 +8,9 @@
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-poppins);
+  --font-montserrat: var(--font-montserrat);
+  --font-poppins: var(--font-poppins);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -22,5 +23,57 @@
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-poppins), sans-serif;
+}
+
+a, button {
+  cursor: pointer;
+}
+
+/* ── Footer links: animated underline on hover ── */
+.footer-link {
+  position: relative;
+  display: block;
+  color: white;
+  font-size: 0.875rem;
+  line-height: 1.625;
+  cursor: pointer;
+  text-decoration: none;
+  transition: color 200ms ease;
+}
+.footer-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  height: 1px;
+  width: 0;
+  background-color: white;
+  transition: width 300ms ease-out;
+}
+.footer-link:hover {
+  color: rgba(255, 255, 255, 0.75);
+}
+.footer-link:hover::after {
+  width: 100%;
+}
+
+/* ── Vimeo full-screen background video ── */
+.vimeo-bg {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+}
+
+.vimeo-bg iframe {
+  /* keep 16:9 ratio, always cover the viewport */
+  width: 100vw;
+  height: 56.25vw;   /* 100 / 16 * 9 */
+  min-height: 100vh;
+  min-width: 177.78vh; /* 100 / 9 * 16 */
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 0;
 }
