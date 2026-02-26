@@ -39,7 +39,7 @@ export default function ContactSection() {
     <section
       ref={sectionRef}
       className="relative w-full h-[85vh] will-change-transform"
-      style={{ backgroundColor: '#0a0a0a', zIndex: 2 }}
+      style={{ backgroundColor: '#0a0a0a', zIndex: 2, pointerEvents: 'auto' }}
     >
       {/* ── Centre CTA ── */}
       <div className="absolute inset-0 flex flex-col items-center justify-center gap-6 px-12">

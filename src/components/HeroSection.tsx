@@ -63,7 +63,7 @@ export default function HeroSection() {
   }, [])
 
   return (
-    <section className="relative w-full h-screen overflow-hidden bg-black">
+    <section className="relative w-full h-screen overflow-hidden bg-black" style={{ pointerEvents: 'auto' }}>
 
       {/* ── Background video — cycles through all videos on end ── */}
       <div className="absolute inset-0 z-0 pointer-events-none">

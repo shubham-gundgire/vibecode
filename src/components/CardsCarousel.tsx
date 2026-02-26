@@ -128,7 +128,7 @@ export default function CardsCarousel() {
     <section
       ref={sectionRef}
       className="relative w-full h-screen overflow-hidden"
-      style={{ backgroundColor: '#eae6de' }}
+      style={{ backgroundColor: '#eae6de', pointerEvents: 'auto' }}
     >
       <div className="w-full h-full relative">
         {CARDS.map((card, i) => (
